@@ -1,0 +1,317 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  background-image: url(/images/logo.png), linear-gradient(#fff, #B2E5FE);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: 100%;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+@media (max-width: 800px) {
+  .header {
+    background-size: auto 100px;
+  }
+}
+
+
+.header nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: fixed;
+  top: 0;
+  z-index: 10;
+}
+
+.header nav a {
+  background: #ACCB41;
+  border-radius: 20px;
+  padding: 5px 15px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.header nav a:hover,
+.header nav .active {
+  background: #B2E5FE;
+}
+
+section.arca {
+  background-color: #ACCB41;
+}
+.arca h1 {
+  margin: 0;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 28px;
+}
+
+.arca .columns {
+  display: flex;
+}
+
+.arca .columns div {
+  width: 50%;
+}
+
+@media (max-width: 800px) {
+  .arca .container {
+    padding: 0 20px;
+  }
+
+  .arca .columns {
+    flex-direction: column;
+  }
+
+  .arca .columns div {
+    width: initial;
+  }
+}
+
+
+
+
+
+section.doe {
+  background-color: #B2E5FE;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+section.doe:before {
+  content: '';
+  width: 100%;
+  height: 100px;
+  background-image: url(/images/line-effect1.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  display: block;
+}
+
+section.doe:after {
+  content: '';
+  width: 100%;
+  height: 100px;
+  background-image: url(/images/line-effect2.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-color: #fff;
+  display: block;
+  position: absolute;
+  bottom: 0;
+}
+
+.doe h2 {
+  text-align: center;
+}
+
+.doe .como_doar {
+  background: #fff;
+  border-radius: 20px;
+  max-width: 760px;
+  margin: 50px auto;
+  color: #000654;
+  padding: 10px;
+}
+
+.doe .como_doar h3 {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.doe .columns {
+  display: flex;
+  gap: 20px;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.doe .columns>div {
+  width: 33%;
+  padding: 10px;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .doe .container {
+    padding: 0 20px;
+  }
+
+  .doe .columns {
+    flex-direction: column;
+  }
+
+  .doe .columns>div {
+    width: 100%;
+  }
+}
+
+
+
+
+section.contacts {
+  background-color: #fff;
+}
+
+.contacts .columns {
+  display: flex;
+}
+
+.contacts .container>.columns {
+  gap: 40px;
+}
+
+.contacts .columns>div {
+  width: 50%;
+}
+
+
+.contacts ul {
+  list-style: none;
+  padding: 0;
+  font-size: 16px;
+}
+
+.contacts ul li {
+  gap: 10px;
+  border-bottom: 1px solid #EFEFEF;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.contacts ul .icon {
+  width: auto;
+  color: #8F6739;
+  font-size: 28px;
+}
+
+.contacts ul .content {
+  flex: 1;
+}
+
+.contacts ul .content .label {
+  color: #8F6739;
+}
+
+.contacts .columns .form {
+  background: #D8E6A5;
+  border-radius: 20px;
+  border: 1px solid #CCDF8A;
+  padding: 20px;
+  width: 60%;
+}
+
+.contacts .columns .form .columns {
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.contacts .columns .form .columns input,
+.contacts .columns .form textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #CCDF8A;
+}
+
+.contacts .columns .form .btn {
+  text-align: right;
+  margin-top: 15px;
+}
+
+.contacts .columns .form .btn button {
+  background-color: #8F6739;
+  color: #fff;
+  border-radius: 20px;
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .contacts .container {
+    padding: 0 20px;
+  }
+
+  .contacts .container>.columns {
+    flex-direction: column;
+  }
+
+  .contacts .container>.columns>div {
+    width: 100%;
+  }
+}
+
+
+
+.footer {
+  background: #ACCB41;
+  position: relative;
+  margin-top: 100px;
+  color: black;
+  padding: 20px 0;
+}
+
+.footer:before {
+  content: '';
+  height: 200px;
+  width: 100%;
+  position: absolute;
+  background: url(/images/logo.png);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  top: -199px;
+}
+
+
+.footer p {
+  text-align: center;
+  color: #747A5F;
+}
+
+@media (max-width: 800px) {
+  .footer:before {
+    background-size: auto 100px;
+  }
+
+  .footer p {
+    font-size: 11px;
+  }
+}
+
+
+@media (prefers-color-scheme: dark) {
+
+  .card,
+  .footer {
+    border-color: #222;
+  }
+
+  .code {
+    background: #111;
+  }
+
+  .logo img {
+    filter: invert(1);
+  }
+}
+
+.video {
+  margin-left: 50vw;
+  transform: translate(-50%);
+
+}

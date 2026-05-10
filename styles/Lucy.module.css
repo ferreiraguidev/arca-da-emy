@@ -1,0 +1,16 @@
+
+
+
+
+.card{
+  width: 50%;
+  flex-direction: column;
+  width: initial;
+  padding: 70px;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  display: block;
+  text-align: center;
+
+}
